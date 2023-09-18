@@ -3,7 +3,7 @@
 ##  What is the goal of this project:
 
 Create a device for monitoring the following parameters inside an airtight 3D filament box.
-* Height the spool.
+* Weight of spool + filament.
 * Temperature.
 * Humidity. 
 
@@ -13,6 +13,7 @@ Additional data:
 * Diameter of the filament.
 * Bed temp.
 * Extruder temp.
+* Empty spool Weight
 
 
 
